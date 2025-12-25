@@ -1,8 +1,6 @@
 # Twitter Web Posting Automation 
 
-This project automates posting to Twitter through a browser-driven workflow orchestrated by n8n. It helps run scheduled and event-driven posting pipelines without relying on direct Twitter API publishing.
-
-Built for reliability, this repo combines n8n orchestration with Playwright-based web automation, logging, retries, and safety controls to keep posting consistent and maintainable.
+This project automates posting to Twitter through a browser-driven workflow orchestrated by n8n. It helps run scheduled and event-driven posting pipelines without relying on direct Twitter API publishing. Built for reliability, this repo combines n8n orchestration with Playwright-based web automation, logging, retries, and safety controls to keep posting consistent and maintainable.
 
 
 <p align="center">
